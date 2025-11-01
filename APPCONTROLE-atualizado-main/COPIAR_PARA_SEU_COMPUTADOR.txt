@@ -1,0 +1,58 @@
+=================================================================
+    📁 ARQUIVOS PARA COPIAR PARA SEU COMPUTADOR OFFLINE
+=================================================================
+
+ESTRUTURA DE PASTAS QUE VOCÊ PRECISA CRIAR:
+
+Meu-Computador/
+└── budget-master/
+    ├── backend/
+    │   ├── server.py
+    │   ├── requirements.txt
+    │   └── .env
+    │
+    ├── frontend/
+    │   ├── src/
+    │   │   ├── App.js
+    │   │   ├── App.css
+    │   │   └── index.js
+    │   ├── public/
+    │   │   └── index.html
+    │   ├── package.json
+    │   └── .env
+    │
+    ├── INSTALACAO_OFFLINE.md
+    └── README_SIMPLES.md
+
+=================================================================
+TODOS OS ARQUIVOS ESTÃO NA PASTA /app DO SISTEMA ATUAL
+=================================================================
+
+PASSO A PASSO PARA COPIAR:
+
+1. Crie uma pasta chamada "budget-master" no seu computador
+
+2. Copie TODOS os arquivos de /app/backend/ para budget-master/backend/
+
+3. Copie TODOS os arquivos de /app/frontend/ para budget-master/frontend/
+
+4. Copie os arquivos:
+   - INSTALACAO_OFFLINE.md
+   - README_SIMPLES.md
+   
+   Para a pasta budget-master/
+
+5. Siga as instruções do arquivo INSTALACAO_OFFLINE.md
+
+=================================================================
+IMPORTANTE: INTERNET SÓ É NECESSÁRIA PARA:
+=================================================================
+
+✅ Baixar Python, Node.js e MongoDB (APENAS UMA VEZ)
+✅ Instalar as bibliotecas (npm install e pip install) (APENAS UMA VEZ)
+
+❌ Depois disso, NUNCA MAIS precisa de internet!
+❌ Todos os dados ficam no SEU computador
+❌ Ninguém tem acesso aos seus dados
+
+=================================================================

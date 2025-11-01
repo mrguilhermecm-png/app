@@ -1,0 +1,164 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║                  👋 BEM-VINDO AO BUDGET MASTER!              ║
+║            Sistema de Controle Financeiro Empresarial         ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+
+        🎯 VOCÊ ESTÁ A 1 CLIQUE DE COMEÇAR! 🎯
+
+
+═══════════════════════════════════════════════════════════════
+   ESCOLHA SUA OPÇÃO:
+═══════════════════════════════════════════════════════════════
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  🚀 OPÇÃO 1: INSTALAÇÃO AUTOMÁTICA (RECOMENDADO)          ┃
+┃                                                            ┃
+┃  Arquivo: INSTALAR_TUDO_AUTOMATICO.bat                    ┃
+┃                                                            ┃
+┃  ✅ Instala TUDO automaticamente                          ┃
+┃  ✅ Apenas 1 clique (botão direito → executar como admin) ┃
+┃  ✅ 10-15 minutos e está pronto                           ┃
+┃                                                            ┃
+┃  👉 COMECE AQUI SE ESTÁ COMEÇANDO!                        ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  📥 OPÇÃO 2: INSTALAÇÃO MANUAL (PASSO A PASSO)            ┃
+┃                                                            ┃
+┃  Arquivo: INSTALACAO_WINDOWS_COMPLETA.txt                 ┃
+┃                                                            ┃
+┃  ✅ Controle total do processo                            ┃
+┃  ✅ Instala cada programa individualmente                 ┃
+┃  ✅ Melhor se algo der errado                             ┃
+┃                                                            ┃
+┃  👉 USE SE A OPÇÃO 1 NÃO FUNCIONAR                        ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃  📚 JÁ INSTALOU? APRENDA A USAR                           ┃
+┃                                                            ┃
+┃  Arquivo: LEIA_PRIMEIRO.txt                               ┃
+┃                                                            ┃
+┃  ✅ Como usar o sistema                                   ┃
+┃  ✅ Criar usuário e fazer login                           ┃
+┃  ✅ Adicionar despesas e ferramentas                      ┃
+┃                                                            ┃
+┃  👉 LEIA DEPOIS DE INSTALAR                               ┃
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛
+
+
+═══════════════════════════════════════════════════════════════
+   ⚡ INÍCIO RÁPIDO - 3 PASSOS:
+═══════════════════════════════════════════════════════════════
+
+   1️⃣  Clique com BOTÃO DIREITO em:
+       INSTALAR_TUDO_AUTOMATICO.bat
+
+   2️⃣  Escolha: "Executar como administrador"
+
+   3️⃣  Aguarde 10-15 minutos
+
+   ✅ PRONTO! Use os atalhos da área de trabalho
+
+
+═══════════════════════════════════════════════════════════════
+   📂 ARQUIVOS IMPORTANTES:
+═══════════════════════════════════════════════════════════════
+
+   📄 COMECE_AQUI.txt (este arquivo)
+      → Você está aqui agora!
+
+   🚀 INSTALAR_TUDO_AUTOMATICO.bat
+      → Instalação automática completa
+
+   📋 INSTALACAO_WINDOWS_COMPLETA.txt
+      → Guia de instalação detalhado
+
+   📖 LEIA_PRIMEIRO.txt
+      → Como usar o sistema
+
+   💻 INICIAR_BACKEND.bat
+      → Inicia o servidor (use depois de instalar)
+
+   🎨 INICIAR_FRONTEND.bat
+      → Inicia a interface (use depois de instalar)
+
+
+═══════════════════════════════════════════════════════════════
+   ❓ DÚVIDAS FREQUENTES:
+═══════════════════════════════════════════════════════════════
+
+   Q: É difícil instalar?
+   A: ❌ NÃO! Só 1 clique com o instalador automático!
+
+   Q: Precisa de internet?
+   A: ✅ SIM, mas só na instalação. Depois funciona offline!
+
+   Q: Quanto tempo demora?
+   A: ⏱️ 10-15 minutos
+
+   Q: Preciso ser administrador do Windows?
+   A: ✅ SIM, para instalar os programas necessários
+
+   Q: É seguro?
+   A: ✅ SIM! Todos os dados ficam no SEU computador
+
+   Q: Funciona sem internet depois?
+   A: ✅ SIM! 100% offline após instalação
+
+
+═══════════════════════════════════════════════════════════════
+   🎯 DEPOIS DE INSTALAR:
+═══════════════════════════════════════════════════════════════
+
+   Você terá estes atalhos na ÁREA DE TRABALHO:
+
+   📊 Budget Master - Backend
+      → Clique PRIMEIRO (inicia o servidor)
+
+   🎨 Budget Master - Frontend
+      → Clique DEPOIS (abre o site)
+
+   📖 Budget Master - Documentação
+      → Ajuda e instruções
+
+
+═══════════════════════════════════════════════════════════════
+   ⚠️  IMPORTANTE:
+═══════════════════════════════════════════════════════════════
+
+   ✅ Execute SEMPRE como Administrador
+   ✅ Tenha internet disponível
+   ✅ Desative antivírus temporariamente se der erro
+   ✅ Não feche o instalador enquanto estiver rodando
+
+
+═══════════════════════════════════════════════════════════════
+   🆘 SE DER ERRO:
+═══════════════════════════════════════════════════════════════
+
+   1. Leia: INSTALACAO_WINDOWS_COMPLETA.txt
+   2. Tente a instalação manual (OPÇÃO 2)
+   3. Veja a seção "Problemas Comuns"
+
+
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║         🎉 PRONTO PARA COMEÇAR? 🎉                           ║
+║                                                               ║
+║      Clique com botão direito em:                            ║
+║      INSTALAR_TUDO_AUTOMATICO.bat                            ║
+║      →  "Executar como administrador"                        ║
+║                                                               ║
+║      E em 15 minutos você estará usando o Budget Master!     ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+
+         Feito com ❤️ para ser FÁCIL de usar!

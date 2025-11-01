@@ -1,0 +1,188 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║      💰 BUDGET MASTER - SISTEMA DE CONTROLE FINANCEIRO       ║
+║                  100% OFFLINE E EM PORTUGUÊS                  ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+👋 OLÁ! BEM-VINDO AO BUDGET MASTER!
+
+Este é um sistema SIMPLES para controlar despesas e ferramentas
+da sua empresa. Foi feito para ser FÁCIL de usar e rodar no SEU
+computador, SEM INTERNET!
+
+
+═══════════════════════════════════════════════════════════════
+📚 ARQUIVOS IMPORTANTES - LEIA NESTA ORDEM:
+═══════════════════════════════════════════════════════════════
+
+1️⃣  LEIA_PRIMEIRO.txt (este arquivo)
+    → Você está aqui! 👈
+
+2️⃣  README_SIMPLES.md
+    → Explicação geral do sistema
+
+3️⃣  INSTALACAO_OFFLINE.md
+    → Passo a passo para instalar
+
+4️⃣  COMANDOS_RAPIDOS.txt
+    → Comandos úteis para usar no dia a dia
+
+
+═══════════════════════════════════════════════════════════════
+🚀 INÍCIO RÁPIDO (3 PASSOS)
+═══════════════════════════════════════════════════════════════
+
+╭─────────────────────────────────────────────────────────────╮
+│ PASSO 1: INSTALAR PROGRAMAS (APENAS UMA VEZ)               │
+├─────────────────────────────────────────────────────────────┤
+│                                                             │
+│  Baixe e instale (com internet):                           │
+│                                                             │
+│  ✅ Python 3.8+                                            │
+│     https://www.python.org/downloads/                      │
+│                                                             │
+│  ✅ Node.js 16+                                            │
+│     https://nodejs.org/                                    │
+│                                                             │
+│  ✅ MongoDB Community                                      │
+│     https://www.mongodb.com/try/download/community         │
+│                                                             │
+╰─────────────────────────────────────────────────────────────╯
+
+
+╭─────────────────────────────────────────────────────────────╮
+│ PASSO 2: INSTALAR O SISTEMA (APENAS UMA VEZ)               │
+├─────────────────────────────────────────────────────────────┤
+│                                                             │
+│  💻 WINDOWS:                                               │
+│     Dê dois cliques em: INSTALAR_WINDOWS.bat              │
+│                                                             │
+│  🍎 MAC / 🐧 LINUX:                                        │
+│     Abra o terminal e execute:                             │
+│     chmod +x instalar_linux_mac.sh                         │
+│     ./instalar_linux_mac.sh                                │
+│                                                             │
+╰─────────────────────────────────────────────────────────────╯
+
+
+╭─────────────────────────────────────────────────────────────╮
+│ PASSO 3: USAR O SISTEMA (TODA VEZ)                         │
+├─────────────────────────────────────────────────────────────┤
+│                                                             │
+│  💻 WINDOWS:                                               │
+│     1. Dê dois cliques em: INICIAR_BACKEND.bat            │
+│     2. Dê dois cliques em: INICIAR_FRONTEND.bat           │
+│                                                             │
+│  🍎 MAC / 🐧 LINUX:                                        │
+│     Terminal 1: ./iniciar_backend.sh                       │
+│     Terminal 2: ./iniciar_frontend.sh                      │
+│                                                             │
+│  🌐 O navegador abrirá automaticamente!                   │
+│     http://localhost:3000                                  │
+│                                                             │
+╰─────────────────────────────────────────────────────────────╯
+
+
+═══════════════════════════════════════════════════════════════
+📋 ESTRUTURA DO PROJETO
+═══════════════════════════════════════════════════════════════
+
+budget-master/
+├── 📄 LEIA_PRIMEIRO.txt        ← Este arquivo
+├── 📄 README_SIMPLES.md         ← Guia completo
+├── 📄 INSTALACAO_OFFLINE.md     ← Instalação detalhada
+├── 📄 COMANDOS_RAPIDOS.txt      ← Comandos úteis
+│
+├── 🔧 INSTALAR_WINDOWS.bat      ← Instalador Windows
+├── 🔧 INICIAR_BACKEND.bat       ← Iniciar backend (Win)
+├── 🔧 INICIAR_FRONTEND.bat      ← Iniciar frontend (Win)
+│
+├── 🔧 instalar_linux_mac.sh     ← Instalador Mac/Linux
+├── 🔧 iniciar_backend.sh        ← Iniciar backend (Mac/Linux)
+├── 🔧 iniciar_frontend.sh       ← Iniciar frontend (Mac/Linux)
+│
+├── 📁 backend/
+│   ├── server.py                ← Código do servidor
+│   ├── requirements_SIMPLES.txt ← Bibliotecas necessárias
+│   └── .env                     ← Configurações
+│
+└── 📁 frontend/
+    ├── src/
+    │   ├── App.js               ← Código da interface
+    │   └── App.css              ← Estilos
+    ├── package.json             ← Bibliotecas necessárias
+    └── .env                     ← Configurações
+
+
+═══════════════════════════════════════════════════════════════
+🎯 O QUE O SISTEMA FAZ?
+═══════════════════════════════════════════════════════════════
+
+✅ Controla despesas operacionais da empresa
+✅ Gerencia ferramentas e equipamentos
+✅ Registra gastos extras não planejados
+✅ Gera relatórios em PDF e Excel
+✅ Mostra gráficos e estatísticas
+✅ Sistema de usuários (Admin e Usuário)
+✅ Alertas quando limites são excedidos
+
+
+═══════════════════════════════════════════════════════════════
+❓ PERGUNTAS FREQUENTES
+═══════════════════════════════════════════════════════════════
+
+Q: Preciso de internet?
+A: ❌ NÃO! Só para instalar (primeira vez). Depois funciona offline.
+
+Q: É seguro?
+A: ✅ SIM! Todos os dados ficam APENAS no seu computador.
+
+Q: É difícil de usar?
+A: ❌ NÃO! Interface simples em português.
+
+Q: Posso personalizar?
+A: ✅ SIM! Os arquivos são simples de editar.
+
+Q: Funciona no celular?
+A: ✅ SIM! Acesse pelo navegador do celular.
+
+Q: É grátis?
+A: ✅ SIM! Totalmente gratuito.
+
+
+═══════════════════════════════════════════════════════════════
+🆘 PRECISA DE AJUDA?
+═══════════════════════════════════════════════════════════════
+
+1. Leia o arquivo README_SIMPLES.md
+2. Veja o COMANDOS_RAPIDOS.txt
+3. Verifique a seção "Problemas Comuns" em INSTALACAO_OFFLINE.md
+
+
+═══════════════════════════════════════════════════════════════
+💡 DICAS IMPORTANTES
+═══════════════════════════════════════════════════════════════
+
+✅ Faça backup dos dados regularmente
+✅ Não mexa nos arquivos .env sem necessidade
+✅ Crie primeiro um usuário Administrador
+✅ Teste o sistema antes de usar em produção
+
+
+═══════════════════════════════════════════════════════════════
+📞 VERSÕES RECOMENDADAS
+═══════════════════════════════════════════════════════════════
+
+Python:  3.8 ou superior  →  https://python.org
+Node.js: 16 ou superior   →  https://nodejs.org
+MongoDB: 5.0 ou superior  →  https://mongodb.com
+
+
+═══════════════════════════════════════════════════════════════
+
+          🎉 TUDO PRONTO! AGORA É SÓ INSTALAR E USAR! 🎉
+
+═══════════════════════════════════════════════════════════════
+
+Feito com ❤️ para ser SIMPLES, OFFLINE e em PORTUGUÊS!

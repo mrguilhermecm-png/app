@@ -1,0 +1,173 @@
+=================================================================
+    ⚡ COMANDOS RÁPIDOS - Budget Master
+=================================================================
+
+🟢 INICIAR O SISTEMA (fazer isso toda vez que quiser usar)
+=================================================================
+
+1. Abra o Terminal/Prompt de Comando
+
+2. Vá até a pasta do backend:
+   cd caminho/ate/budget-master/backend
+
+3. Inicie o backend:
+   python -m uvicorn server:app --host 0.0.0.0 --port 8001 --reload
+
+4. Abra OUTRO Terminal/Prompt
+
+5. Vá até a pasta do frontend:
+   cd caminho/ate/budget-master/frontend
+
+6. Inicie o frontend:
+   npm start
+
+7. PRONTO! O navegador abrirá automaticamente em http://localhost:3000
+
+
+🔴 PARAR O SISTEMA
+=================================================================
+
+Nos dois terminais, pressione: Ctrl + C
+
+
+📦 INSTALAR (fazer apenas UMA VEZ)
+=================================================================
+
+BACKEND:
+cd backend
+pip install -r requirements_SIMPLES.txt
+
+FRONTEND:
+cd frontend
+npm install
+
+
+🔍 VERIFICAR SE ESTÁ FUNCIONANDO
+=================================================================
+
+Backend: Abra http://localhost:8001/api/ no navegador
+         Deve aparecer: {"message": "API funcionando"}
+
+Frontend: Abra http://localhost:3000 no navegador
+          Deve aparecer a tela de login
+
+
+🗄️ VERIFICAR MONGODB
+=================================================================
+
+Windows:
+- Abra "Serviços" (services.msc)
+- Procure "MongoDB"
+- Deve estar "Em execução"
+
+Mac/Linux:
+sudo systemctl status mongod
+
+
+💾 BACKUP DOS DADOS
+=================================================================
+
+FAZER BACKUP:
+mongodump --db test_database --out C:\Backup
+
+RESTAURAR BACKUP:
+mongorestore --db test_database C:\Backup\test_database
+
+
+🧹 LIMPAR DADOS (CUIDADO!)
+=================================================================
+
+Para começar do zero:
+
+mongo
+use test_database
+db.operational_expenses.drop()
+db.additional_expenses.drop()
+db.tools.drop()
+db.notifications.drop()
+exit
+
+
+🆘 PROBLEMAS COMUNS
+=================================================================
+
+❌ Erro: "python não reconhecido"
+   Solução: Reinstale Python e marque "Add to PATH"
+
+❌ Erro: "npm não reconhecido"
+   Solução: Reinstale Node.js
+
+❌ Erro: "MongoDB connection refused"
+   Solução: Inicie o serviço do MongoDB
+
+❌ Erro: "Porta 8001 já em uso"
+   Solução: Mude a porta: --port 8002
+
+❌ Erro: "Porta 3000 já em uso"
+   Solução: PORT=3001 npm start
+
+
+📱 ACESSAR DE OUTRO DISPOSITIVO NA REDE
+=================================================================
+
+1. Descubra o IP do seu computador:
+   Windows: ipconfig
+   Mac/Linux: ifconfig
+
+2. No outro dispositivo, acesse:
+   http://SEU_IP:3000
+
+Exemplo: http://192.168.1.100:3000
+
+
+🔐 USUÁRIO PADRÃO RECOMENDADO
+=================================================================
+
+Nome: admin
+Senha: admin123
+Função: Administrador
+
+(Crie na primeira vez que abrir o sistema)
+
+
+📞 VERSÕES NECESSÁRIAS
+=================================================================
+
+✅ Python: 3.8 ou superior
+✅ Node.js: 16 ou superior  
+✅ MongoDB: 5.0 ou superior
+
+
+🎯 ARQUIVOS IMPORTANTES
+=================================================================
+
+backend/server.py - Código principal do servidor
+frontend/src/App.js - Código principal da interface
+backend/.env - Configurações do backend
+frontend/.env - Configurações do frontend
+
+
+⚙️ CONFIGURAÇÕES IMPORTANTES
+=================================================================
+
+NÃO MEXA nesses arquivos a menos que saiba o que está fazendo:
+
+backend/.env:
+- MONGO_URL=mongodb://localhost:27017
+- DB_NAME=test_database
+
+frontend/.env:
+- REACT_APP_BACKEND_URL=http://localhost:8001
+
+
+🎨 PERSONALIZAR
+=================================================================
+
+Mudar cores: frontend/src/App.css
+Mudar textos: frontend/src/App.js
+Mudar limites: backend/server.py (linha ~150)
+
+
+=================================================================
+         Tudo que você precisa em um só arquivo! 📋
+=================================================================
