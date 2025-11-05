@@ -243,7 +243,7 @@ def create_operational_expense(
     
     check_weekly_expense_limit(db)
     
-    return OperationalExpense.model_validate(expense)
+    return OperationalExpense.from_orm(expense)
 
 @api_router.get("/expenses/operational", response_model=List[OperationalExpense])
 def get_operational_expenses(
@@ -261,7 +261,7 @@ def get_operational_expenses(
         query = query.filter(OperationalExpenseDB.category == category)
     
     expenses = query.all()
-    return [OperationalExpense.model_validate(exp) for exp in expenses]
+    return [OperationalExpense.from_orm(exp) for exp in expenses]
 
 @api_router.put("/expenses/operational/{expense_id}", response_model=OperationalExpense)
 def update_operational_expense(
@@ -283,7 +283,7 @@ def update_operational_expense(
     db.commit()
     db.refresh(expense)
     
-    return OperationalExpense.model_validate(expense)
+    return OperationalExpense.from_orm(expense)
 
 @api_router.delete("/expenses/operational/{expense_id}")
 def delete_operational_expense(
@@ -324,7 +324,7 @@ def create_tool(
     db.commit()
     db.refresh(tool)
     
-    return Tool.model_validate(tool)
+    return Tool.from_orm(tool)
 
 @api_router.get("/tools", response_model=List[Tool])
 def get_tools(
@@ -346,7 +346,7 @@ def get_tools(
         )
     
     tools = query.all()
-    return [Tool.model_validate(tool) for tool in tools]
+    return [Tool.from_orm(tool) for tool in tools]
 
 @api_router.put("/tools/{tool_id}", response_model=Tool)
 def update_tool(
@@ -365,7 +365,7 @@ def update_tool(
     db.commit()
     db.refresh(tool)
     
-    return Tool.model_validate(tool)
+    return Tool.from_orm(tool)
 
 @api_router.delete("/tools/{tool_id}")
 def delete_tool(
@@ -403,7 +403,7 @@ def create_additional_expense(
     
     check_monthly_additional_expense_limit(db)
     
-    return AdditionalExpense.model_validate(expense)
+    return AdditionalExpense.from_orm(expense)
 
 @api_router.get("/expenses/additional", response_model=List[AdditionalExpense])
 def get_additional_expenses(
@@ -417,7 +417,7 @@ def get_additional_expenses(
         query = query.filter(AdditionalExpenseDB.date.like(f'{month}%'))
     
     expenses = query.all()
-    return [AdditionalExpense.model_validate(exp) for exp in expenses]
+    return [AdditionalExpense.from_orm(exp) for exp in expenses]
 
 @api_router.put("/expenses/additional/{expense_id}", response_model=AdditionalExpense)
 def update_additional_expense(
@@ -439,7 +439,7 @@ def update_additional_expense(
     db.commit()
     db.refresh(expense)
     
-    return AdditionalExpense.model_validate(expense)
+    return AdditionalExpense.from_orm(expense)
 
 @api_router.delete("/expenses/additional/{expense_id}")
 def delete_additional_expense(
@@ -475,7 +475,7 @@ def get_settings(
         db.commit()
         db.refresh(settings)
     
-    return Settings.model_validate(settings)
+    return Settings.from_orm(settings)
 
 @api_router.put("/settings", response_model=Settings)
 def update_settings(
@@ -494,7 +494,7 @@ def update_settings(
     db.commit()
     db.refresh(settings)
     
-    return Settings.model_validate(settings)
+    return Settings.from_orm(settings)
 
 # Notifications Routes
 @api_router.get("/notifications", response_model=List[Notification])
@@ -508,7 +508,7 @@ def get_notifications(
         query = query.filter(NotificationDB.read == False)
     
     notifications = query.order_by(NotificationDB.created_at.desc()).limit(100).all()
-    return [Notification.model_validate(notif) for notif in notifications]
+    return [Notification.from_orm(notif) for notif in notifications]
 
 @api_router.put("/notifications/{notification_id}/read")
 def mark_notification_read(
