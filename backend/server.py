@@ -37,11 +37,13 @@ security = HTTPBearer()
 
 # Pydantic Models for API
 class User(BaseModel):
-    model_config = ConfigDict(from_attributes=True)
     id: str
     username: str
     role: UserRole
     created_at: datetime
+    
+    class Config:
+        orm_mode = True
 
 class UserCreate(BaseModel):
     username: str
