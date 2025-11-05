@@ -217,7 +217,7 @@ def login(credentials: UserLogin, db: Session = Depends(get_db)):
 
 @api_router.get("/auth/me", response_model=User)
 def get_me(current_user: UserDB = Depends(get_current_user)):
-    return User.model_validate(current_user)
+    return User.from_orm(current_user)
 
 # Operational Expenses Routes
 @api_router.post("/expenses/operational", response_model=OperationalExpense)
