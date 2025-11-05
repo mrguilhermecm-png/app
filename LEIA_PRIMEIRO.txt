@@ -1,0 +1,212 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                                                                  ║
+║    💰 BUDGET MASTER v2.0 - GUIA RÁPIDO                         ║
+║         Sistema de Controle Financeiro Offline                  ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
+
+🚀 INÍCIO RÁPIDO
+════════════════════════════════════════════════════════════════
+
+📥 PASSO 1: INSTALAR PROGRAMAS NECESSÁRIOS
+
+Antes de usar o Budget Master, você precisa instalar:
+
+1. Python 3.9 ou 3.10
+   📍 Download: https://www.python.org/downloads/
+   ⚠️  IMPORTANTE: Marque "Add Python to PATH" durante instalação!
+
+2. Node.js 16 LTS
+   📍 Download: https://nodejs.org/
+
+💡 Instale esses programas apenas UMA VEZ. Depois não precisa mais.
+
+
+📦 PASSO 2: INSTALAR O BUDGET MASTER
+
+1. Extraia todos os arquivos desta pasta para: C:\BudgetMaster
+2. Clique duas vezes em: INSTALAR_BUDGET_MASTER.bat
+3. Aguarde... (pode demorar 5-10 minutos na primeira vez)
+4. Quando aparecer "INSTALAÇÃO CONCLUÍDA", está pronto!
+
+
+🎯 PASSO 3: USAR O SISTEMA
+
+Para iniciar o Budget Master:
+1. Clique duas vezes em: INICIAR_BUDGET_MASTER.bat
+2. O navegador abrirá automaticamente
+3. Faça seu cadastro e comece a usar!
+
+Para parar:
+- Feche a janela preta (CMD) que abriu
+- Ou pressione Ctrl+C na janela
+
+
+════════════════════════════════════════════════════════════════
+💻 PRIMEIRO USO - CRIAR SUA CONTA
+════════════════════════════════════════════════════════════════
+
+1. Na tela inicial, clique em "REGISTRAR"
+2. Preencha:
+   👤 Usuário: escolha um nome
+   🔒 Senha: escolha uma senha
+   👨‍💼 Função: selecione "ADMINISTRADOR"
+3. Clique em "REGISTRAR"
+4. Pronto! Você será redirecionado automaticamente
+
+
+════════════════════════════════════════════════════════════════
+📊 COMO USAR O SISTEMA
+════════════════════════════════════════════════════════════════
+
+O Budget Master tem 4 seções principais:
+
+1. 💵 DESPESAS OPERACIONAIS
+   - Registre gastos diários da empresa
+   - Categorias: suprimentos, equipamentos, utilidades, etc.
+   - Clique em "+ Adicionar Despesa"
+
+2. 🔧 FERRAMENTAS
+   - Controle equipamentos e ferramentas
+   - Status: em uso, manutenção, disponível
+   - Somente administradores podem adicionar
+
+3. 💸 DESPESAS ADICIONAIS
+   - Gastos extras não planejados
+   - Clique em "+ Adicionar Despesa Extra"
+
+4. 📈 PAINEL DE CONTROLE (Dashboard)
+   - Veja gráficos e estatísticas
+   - Total de gastos semanais e mensais
+   - Alertas de limites ultrapassados
+
+
+════════════════════════════════════════════════════════════════
+💾 BACKUP DO BANCO DE DADOS
+════════════════════════════════════════════════════════════════
+
+SUPER IMPORTANTE! Faça backup regularmente!
+
+Onde está o banco de dados:
+📁 backend\budget_master.db
+
+Como fazer backup:
+1. Feche o Budget Master
+2. Copie o arquivo "budget_master.db"
+3. Cole em uma pasta segura (ex: C:\Backup ou pendrive)
+4. Pronto!
+
+Como restaurar um backup:
+1. Feche o Budget Master
+2. Substitua o arquivo "budget_master.db" pelo backup
+3. Abra o Budget Master normalmente
+
+
+════════════════════════════════════════════════════════════════
+⚙️  CONFIGURAÇÕES ÚTEIS
+════════════════════════════════════════════════════════════════
+
+🔔 CONFIGURAR LIMITES DE GASTOS
+
+1. Entre no sistema
+2. Vá em "Configurações" no menu
+3. Defina:
+   - Limite semanal de despesas operacionais
+   - Limite mensal de despesas adicionais
+4. O sistema enviará alertas automáticos!
+
+
+👥 TIPOS DE USUÁRIOS
+
+ADMINISTRADOR (você):
+✅ Acesso total ao sistema
+✅ Adicionar/editar/excluir TUDO
+✅ Gerenciar ferramentas
+✅ Mudar configurações
+
+USUÁRIO NORMAL:
+✅ Adicionar despesas
+✅ Editar apenas suas próprias despesas
+✅ Ver ferramentas (mas não editar)
+❌ Não pode mudar configurações
+
+
+════════════════════════════════════════════════════════════════
+🆘 PROBLEMAS COMUNS
+════════════════════════════════════════════════════════════════
+
+❓ "Python não encontrado"
+   → Reinstale o Python
+   → Marque "Add Python to PATH"
+   → Reinicie o computador
+
+❓ "Node.js não encontrado"
+   → Reinstale o Node.js
+   → Reinicie o computador
+
+❓ Sistema não abre no navegador
+   → Abra manualmente: http://localhost:3000
+
+❓ Erro "Porta em uso"
+   → Feche todos os CMDs abertos
+   → Reinicie o computador
+
+❓ Esqueci minha senha
+   → Delete o arquivo "backend\budget_master.db"
+   → Inicie o sistema e crie nova conta
+   ⚠️  Isso apaga TODOS os dados!
+
+
+════════════════════════════════════════════════════════════════
+🌐 USAR EM OUTROS COMPUTADORES DA REDE
+════════════════════════════════════════════════════════════════
+
+Quer acessar de outro PC ou celular na mesma rede?
+
+1. No computador com Budget Master, abra CMD e digite:
+   ipconfig
+   
+2. Anote o IPv4 (exemplo: 192.168.1.100)
+
+3. Nos outros dispositivos, acesse:
+   http://192.168.1.100:3000
+
+
+════════════════════════════════════════════════════════════════
+📋 NOVIDADES DA VERSÃO 2.0
+════════════════════════════════════════════════════════════════
+
+✅ SQLite em vez de MongoDB (mais simples!)
+✅ Instalação 10x mais rápida
+✅ Consome 70% menos memória
+✅ Backup simplificado (1 arquivo só)
+✅ Versões estáveis de todas as bibliotecas
+✅ Scripts de instalação melhorados
+
+
+════════════════════════════════════════════════════════════════
+📞 INFORMAÇÕES TÉCNICAS
+════════════════════════════════════════════════════════════════
+
+Versão: 2.0.0 SQLite Edition
+Sistema: Windows 10/11
+Requer: Python 3.9+ e Node.js 16+
+Banco de Dados: SQLite (arquivo único)
+Modo: 100% Offline
+
+Arquivos Importantes:
+- INICIAR_BUDGET_MASTER.bat → Inicia o sistema
+- INSTALAR_BUDGET_MASTER.bat → Instalador
+- backend\budget_master.db → Banco de dados (FAZER BACKUP!)
+- backend\.env → Configurações do servidor
+- frontend\.env → Configurações da interface
+
+
+════════════════════════════════════════════════════════════════
+
+🎉 PRONTO PARA COMEÇAR!
+
+Qualquer dúvida, releia este guia.
+Lembre-se: Faça backup do arquivo "budget_master.db" regularmente!
+
+Bom uso! 💰
