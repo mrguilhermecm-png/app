@@ -213,7 +213,7 @@ def login(credentials: UserLogin, db: Session = Depends(get_db)):
         raise HTTPException(status_code=401, detail="Credenciais inválidas")
     
     token = create_token(user.id, user.username, user.role.value)
-    return Token(token=token, user=User.model_validate(user))
+    return Token(token=token, user=User.from_orm(user))
 
 @api_router.get("/auth/me", response_model=User)
 def get_me(current_user: UserDB = Depends(get_current_user)):
