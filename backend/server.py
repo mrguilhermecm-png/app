@@ -59,7 +59,8 @@ class Token(BaseModel):
     user: User
 
 class OperationalExpense(BaseModel):
-    model_config = ConfigDict(from_attributes=True)
+    class Config:
+        orm_mode = True
     id: str
     date: str
     description: str
@@ -84,7 +85,8 @@ class OperationalExpenseUpdate(BaseModel):
     responsible_person: Optional[str] = None
 
 class Tool(BaseModel):
-    model_config = ConfigDict(from_attributes=True)
+    class Config:
+        orm_mode = True
     id: str
     name: str
     serial_number: str
@@ -109,7 +111,8 @@ class ToolUpdate(BaseModel):
     acquisition_date: Optional[str] = None
 
 class AdditionalExpense(BaseModel):
-    model_config = ConfigDict(from_attributes=True)
+    class Config:
+        orm_mode = True
     id: str
     date: str
     reason: str
@@ -128,7 +131,8 @@ class AdditionalExpenseUpdate(BaseModel):
     amount: Optional[float] = None
 
 class Settings(BaseModel):
-    model_config = ConfigDict(from_attributes=True)
+    class Config:
+        orm_mode = True
     id: str = "settings"
     weekly_expense_limit: float = 10000.0
     monthly_additional_expense_limit: float = 5000.0
@@ -138,7 +142,8 @@ class SettingsUpdate(BaseModel):
     monthly_additional_expense_limit: Optional[float] = None
 
 class Notification(BaseModel):
-    model_config = ConfigDict(from_attributes=True)
+    class Config:
+        orm_mode = True
     id: str
     message: str
     type: str
