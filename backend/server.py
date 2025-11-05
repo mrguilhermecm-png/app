@@ -204,7 +204,7 @@ def register(user_data: UserCreate, db: Session = Depends(get_db)):
     db.refresh(user)
     
     token = create_token(user.id, user.username, user.role.value)
-    return Token(token=token, user=User.model_validate(user))
+    return Token(token=token, user=User.from_orm(user))
 
 @api_router.post("/auth/login", response_model=Token)
 def login(credentials: UserLogin, db: Session = Depends(get_db)):
