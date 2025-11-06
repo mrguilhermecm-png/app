@@ -39,20 +39,11 @@ from server import api_router, app as fastapi_app
 # Configura o servidor para servir também o frontend
 frontend_build = BASE_DIR.parent / 'frontend' / 'build'
 
-# Monta a pasta de arquivos estáticos
+# Monta a pasta de arquivos estáticos DEPOIS das rotas da API
 if frontend_build.exists():
+    # Serve arquivos estáticos (CSS, JS, imagens)
     fastapi_app.mount("/static", StaticFiles(directory=str(frontend_build / "static")), name="static")
-    
-    @fastapi_app.get("/")
-    def serve_frontend():
-        return FileResponse(str(frontend_build / "index.html"))
-    
-    @fastapi_app.get("/{full_path:path}")
-    def serve_frontend_routes(full_path: str):
-        file_path = frontend_build / full_path
-        if file_path.exists() and file_path.is_file():
-            return FileResponse(str(file_path))
-        return FileResponse(str(frontend_build / "index.html"))
+    fastapi_app.mount("/", StaticFiles(directory=str(frontend_build), html=True), name="frontend")
 
 def open_browser():
     """Abre o navegador após 2 segundos"""
