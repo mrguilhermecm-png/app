@@ -1,0 +1,208 @@
+═══════════════════════════════════════════════════════════════
+ ✅ CHECKLIST - CRIAR INSTALADOR BUDGET MASTER
+═══════════════════════════════════════════════════════════════
+
+📋 USE ESTE CHECKLIST PARA NÃO ESQUECER NADA!
+
+═══════════════════════════════════════════════════════════════
+FASE 1: PREPARAÇÃO (FAZER UMA VEZ)
+═══════════════════════════════════════════════════════════════
+
+□ Instalar Python 3.9 ou 3.10
+  └─ Link: https://www.python.org/downloads/
+  └─ ⚠️ Marcar "Add Python to PATH"
+
+□ Instalar Node.js 16 LTS
+  └─ Link: https://nodejs.org/
+
+□ Instalar Yarn globalmente
+  └─ Comando: npm install -g yarn
+
+□ Instalar Inno Setup 6
+  └─ Link: https://jrsoftware.org/isdl.php
+
+□ Baixar projeto do GitHub
+  └─ git clone [seu-repositorio]
+
+═══════════════════════════════════════════════════════════════
+FASE 2: GERAR EXECUTÁVEL
+═══════════════════════════════════════════════════════════════
+
+□ Abrir CMD/PowerShell na pasta do projeto
+
+□ Executar: GERAR_EXECUTAVEL.bat
+
+□ Aguardar conclusão (5-10 minutos)
+
+□ Verificar se criou: backend\dist\BudgetMaster\BudgetMaster.exe
+
+□ TESTAR O EXECUTÁVEL:
+  □ Ir para: backend\dist\BudgetMaster\
+  □ Duplo clique em: BudgetMaster.exe
+  □ Verificar se abre o navegador
+  □ Verificar se carrega a tela de login
+  □ Criar uma conta de teste
+  □ Adicionar uma despesa de teste
+  □ Fechar o programa
+
+□ ✅ Se tudo funcionou, continuar
+   ❌ Se não funcionou, ver seção TROUBLESHOOTING abaixo
+
+═══════════════════════════════════════════════════════════════
+FASE 3: CRIAR INSTALADOR
+═══════════════════════════════════════════════════════════════
+
+□ Abrir Inno Setup
+
+□ File → Open → backend\budget_master_installer.iss
+
+□ Build → Compile (ou pressionar F9)
+
+□ Aguardar compilação (2-3 minutos)
+
+□ Verificar se criou: instalador\BudgetMaster_Setup_v2.0.exe
+
+□ TESTAR O INSTALADOR:
+  □ Copiar BudgetMaster_Setup_v2.0.exe para outro local
+  □ Duplo clique
+  □ Seguir o assistente de instalação
+  □ Marcar "Executar Budget Master"
+  □ Clicar Concluir
+  □ Verificar se o programa abre
+  □ Verificar atalho na área de trabalho
+  □ Verificar no Menu Iniciar
+
+□ ✅ Se tudo funcionou, instalador está pronto!
+
+═══════════════════════════════════════════════════════════════
+FASE 4: DISTRIBUIÇÃO
+═══════════════════════════════════════════════════════════════
+
+□ Renomear (opcional):
+  └─ BudgetMaster_Setup_v2.0.exe → BudgetMaster_Instalador.exe
+
+□ Criar pasta de distribuição:
+  Distribuição/
+  ├── BudgetMaster_Instalador.exe
+  ├── README.txt (instruções simples)
+  └── Manual_Usuario.pdf (opcional)
+
+□ Testar em outro computador (se possível)
+
+□ Compartilhar/distribuir!
+
+═══════════════════════════════════════════════════════════════
+TROUBLESHOOTING - SE ALGO DEU ERRADO
+═══════════════════════════════════════════════════════════════
+
+❌ PROBLEMA: "Python não encontrado"
+  ✅ SOLUÇÃO:
+     1. Reinstalar Python
+     2. Marcar "Add Python to PATH"
+     3. Reiniciar CMD
+
+❌ PROBLEMA: "yarn não encontrado"
+  ✅ SOLUÇÃO:
+     1. npm install -g yarn
+     2. Reiniciar CMD
+
+❌ PROBLEMA: "PyInstaller falhou"
+  ✅ SOLUÇÃO:
+     1. pip install --upgrade pip
+     2. pip install --upgrade pyinstaller
+     3. Tentar novamente
+
+❌ PROBLEMA: "Frontend não compila"
+  ✅ SOLUÇÃO:
+     1. cd frontend
+     2. rm -rf node_modules
+     3. yarn install
+     4. yarn build
+
+❌ PROBLEMA: "Executável não abre"
+  ✅ SOLUÇÃO:
+     1. Desativar temporariamente antivírus
+     2. Executar como Administrador
+     3. Verificar logs em: backend\dist\BudgetMaster\
+
+❌ PROBLEMA: "Inno Setup não compila"
+  ✅ SOLUÇÃO:
+     1. Verificar se executável existe em dist\BudgetMaster\
+     2. Verificar caminho no arquivo .iss
+     3. Compilar executável novamente
+
+❌ PROBLEMA: "Instalador criado mas não funciona"
+  ✅ SOLUÇÃO:
+     1. Testar o executável ANTES de criar instalador
+     2. Verificar se todas as DLLs foram incluídas
+     3. Recompilar com: pyinstaller --clean
+
+═══════════════════════════════════════════════════════════════
+DICAS PROFISSIONAIS
+═══════════════════════════════════════════════════════════════
+
+💡 Adicione um ícone:
+   1. Crie ou baixe um arquivo .ico
+   2. Salve como: backend\budget_icon.ico
+   3. Modifique budget_master.spec: icon='budget_icon.ico'
+   4. Recompile
+
+💡 Desative console (depois de testar):
+   1. Modifique budget_master.spec: console=False
+   2. Recompile
+
+💡 Reduza tamanho do executável:
+   1. Use: pyinstaller --onefile (gera 1 arquivo só)
+   2. Trade-off: mais lento para iniciar
+
+💡 Assine digitalmente (opcional):
+   1. Obtenha certificado de assinatura de código
+   2. Use signtool.exe do Windows SDK
+   3. Aumenta confiança dos usuários
+
+═══════════════════════════════════════════════════════════════
+ARQUIVOS IMPORTANTES DO PROJETO
+═══════════════════════════════════════════════════════════════
+
+Você PRECISA destes arquivos:
+
+✅ GERAR_EXECUTAVEL.bat
+✅ GUIA_COMPLETO_INSTALADOR.md
+✅ LICENSE.txt
+✅ backend/budget_master_app.py
+✅ backend/budget_master.spec
+✅ backend/budget_master_installer.iss
+✅ backend/server.py
+✅ backend/database.py
+✅ backend/models.py
+✅ backend/requirements.txt
+✅ frontend/src/
+✅ frontend/package.json
+
+═══════════════════════════════════════════════════════════════
+TEMPO ESTIMADO
+═══════════════════════════════════════════════════════════════
+
+Primeira vez (com instalações):  ~40 minutos
+Próximas vezes:                  ~15 minutos
+  └─ Compilar executável:        ~10 min
+  └─ Criar instalador:           ~3 min
+  └─ Testar:                     ~2 min
+
+═══════════════════════════════════════════════════════════════
+STATUS DO PROJETO
+═══════════════════════════════════════════════════════════════
+
+Marque conforme avança:
+
+□ Fase 1: Preparação      [____%]
+□ Fase 2: Executável      [____%]
+□ Fase 3: Instalador      [____%]
+□ Fase 4: Distribuição    [____%]
+
+✅ PROJETO COMPLETO!
+
+═══════════════════════════════════════════════════════════════
+
+Última atualização: Novembro 2024
+Versão do checklist: 1.0
